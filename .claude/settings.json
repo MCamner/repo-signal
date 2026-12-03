@@ -14,10 +14,20 @@
       "Bash(python -m mypy repo_signal/cli.py --ignore-missing-imports)",
       "Bash(python -m ruff check repo_signal/cli.py)",
       "Bash(python -c \"import repo_signal.cli\")",
-      "Bash(npx pyright *)",
-      "Bash(git -C /Users/mansys/repo-signal diff)",
-      "Bash(git -C /Users/mansys/repo-signal add repo_signal/cli.py .claude/settings.json)",
-      "Bash(git -C /Users/mansys/repo-signal commit -m ' *)"
+      "Bash(npx pyright *)"
+    ],
+    "deny": [
+      "Bash(git reset --hard*)",
+      "Bash(git -C * reset --hard*)",
+      "Bash(rm -rf*)",
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ],
+    "ask": [
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(git -C * push --force*)",
+      "Bash(git -C * push -f*)"
     ]
   }
 }

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify repo-signal"
+  short_description: "Verifiera rapporter och exporter i isolerat repo"
+  default_prompt: "Använd $verifier-repo-signal för att verifiera den aktuella ändringen via riktig CLI-körning och rapportera evidens."

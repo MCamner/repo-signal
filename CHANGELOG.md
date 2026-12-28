@@ -8,6 +8,10 @@
 
 - `verifier-repo-signal`: shared Codex/Claude runtime-verification skill with isolated fixture repos, exact-checkout CLI execution and no fixture memory emission.
 
+### Fixed
+
+- `bin/repo-signal` runs the checkout it belongs to. Before, it always ran `~/repo-signal`, or the checkout in the current directory.
+
 ## [1.9.0] - 2026-10-24
 
 ### Changed

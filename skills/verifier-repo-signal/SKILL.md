@@ -33,8 +33,8 @@ SKIP. For an already merged fix, name the commit or comparison explicitly.
 
 ## Run the chosen checkout
 
-The current `bin/repo-signal` wrapper hardcodes the checkout under HOME.
-Neither that wrapper nor a command on PATH proves which source was run. From
+A command on PATH does not prove which source was run, and older versions of
+the `bin/repo-signal` wrapper hardcode the checkout under HOME. From
 the checkout being verified, use a Python 3.11+ interpreter already installed:
 
 ```bash

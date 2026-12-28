@@ -33,11 +33,10 @@ repo-signal should become the dependable repo-status engine for:
 
 ## Current project state
 
-Current `main` target:
+Current version: **v1.9.0**. See [CHANGELOG.md](CHANGELOG.md) for release details.
 
-```text
-v1.8.0 — TBD
-```
+Unreleased on `main`: shared runtime-verification skill and a launcher fix that
+runs the checkout owning `bin/repo-signal`. No next release version is assigned.
 
 Current highest-priority gate:
 
@@ -102,6 +101,9 @@ repo-signal should remain small, scriptable and contract-driven.
 | v1.5.0  | Review and memory export contract hardening           | Done                 |
 | v1.6.0  | mqobsidian boundary verification                     | Done                 |
 | v1.7.0  | Hermetic generated examples                          | Done                 |
+| v1.7.1 | mq-agent canonical-store integration test fix | Done |
+| v1.8.0 | Checkout-local exports and post-merge wiki publishing | Done |
+| v1.9.0 | PR release mode and verification status | Done |
 
 ---
 

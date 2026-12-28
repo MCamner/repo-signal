@@ -1,7 +1,10 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO_ROOT="$HOME/repo-signal"
+# The checkout this file belongs to, also when it is started through a symlink.
+REPO_ROOT="$(cd "$(dirname "$(realpath "${BASH_SOURCE[0]}")")/.." && pwd)"
 
+# -P keeps the current directory off sys.path. Without it, `-m` would run
+# another checkout's repo_signal when started from inside that checkout.
 PYTHONPATH="$REPO_ROOT${PYTHONPATH:+:$PYTHONPATH}" \
-  python3 -m repo_signal.cli "$@"
+  python3 -P -m repo_signal.cli "$@"

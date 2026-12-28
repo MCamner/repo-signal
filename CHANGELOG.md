@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- `verifier-repo-signal`: shared Codex/Claude runtime-verification skill with isolated fixture repos, exact-checkout CLI execution and no fixture memory emission.
+
 ## [1.9.0] - 2026-10-24
 
 ### Changed

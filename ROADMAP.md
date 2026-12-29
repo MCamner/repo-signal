@@ -1019,5 +1019,5 @@ A release should only be created when:
 ## Current recommended next step
 
 ```text
-v1.8.0 — next release target, scope not yet scheduled
+Undecided — no next release version or scope is assigned
 ```
